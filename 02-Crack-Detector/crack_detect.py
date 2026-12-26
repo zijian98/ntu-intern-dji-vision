@@ -35,7 +35,7 @@ model.eval()
 j = 0
 
 cv2.startWindowThread()
-url = "https://youtu.be/YOUR_VIDEO_ID"
+url = "https://youtu.be/LLi0Ybx6o84"
 video = pafy.new(url)
 best = video.getbest(preftype="mp4")
 cap = cv2.VideoCapture(best.url) # Set cap = cv2.VideoCapture(0) for HDMI capture or webcam
