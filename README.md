@@ -26,3 +26,7 @@ Watch the full recordings on YouTube · [Mavic Mini](https://youtu.be/JP0161wj_B
 My work with the M300 RTK began during the internship. I adapted a [DJI Onboard SDK camera sample](03-M300-SSD/camera-stream-callback-sample.cpp) in C++ to process frames from the drone’s first-person camera. The application runs a [TensorFlow SSD detector](03-M300-SSD/) through OpenCV DNN and saves annotated frames for inspection.
 
 I built on this camera integration in my NTU final-year project, deploying a YOLOv5s detector for cracks and corrosion.
+
+---
+
+*I used AI to help update the documentation. I preserved the original code apart from redacting the API keys.*
