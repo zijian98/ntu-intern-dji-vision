@@ -1,6 +1,10 @@
 # FlyDJI · Android camera controls and drone vision
 
-I built [FlyDJI](01-FlyDJI-2021/) in Java during my 2021 internship. The app uses the DJI Mobile SDK to give a pilot a live camera view, flight controls and waypoint planning. I later explored how computer vision could help inspectors spot cracks in drone footage.
+**NTU internship · 2021 · Android development and computer vision**
+
+I built [FlyDJI](01-FlyDJI-2021/) in Java while learning Android development. Using the DJI Mobile SDK, I connected the [main menu](01-FlyDJI-2021/app/src/main/java/com/dji/flydji_new/MainActivity.java) to a live camera view, flight controls and waypoint planning.
+
+I also began working with the Matrice 300 RTK during the internship. In a separate follow-up in 2022, I tested crack detection on recorded footage from two smaller drones.
 
 ## Hardware and software
 
