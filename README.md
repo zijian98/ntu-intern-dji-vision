@@ -45,7 +45,7 @@ I built on this camera integration in my NTU final-year project, deploying a YOL
 ## Related project and attribution
 
 - [NTU final-year drone inspection project (2022–23)](https://github.com/zijian98/ntu-fyp-drone-inspection): the follow-on defect-detection work.
-- The [DJI Onboard SDK](https://github.com/dji-sdk/Onboard-SDK) camera sample retains its original copyright and license notice in the source. Third-party SDKs, model files and other assets remain subject to their respective terms. No repository-wide open-source license is declared.
+- The [DJI Onboard SDK](https://github.com/dji-sdk/Onboard-SDK) camera sample retains its original copyright and license notice in the source. See [third-party notices](THIRD_PARTY_NOTICES.md) for the unmodified TensorFlow detector's provenance, original download and upstream licence. Third-party SDKs and other assets remain subject to their respective terms. No repository-wide open-source license is declared.
 
 ---
 
