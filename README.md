@@ -6,6 +6,9 @@ I built [FlyDJI](01-FlyDJI-2021/) in Java while learning Android development. Us
 
 I also began working with the Matrice 300 RTK during the internship. In a separate follow-up in 2022, I tested crack detection on recorded footage from two smaller drones.
 
+
+> **Historical project archive.** The original implementation and experimental results are retained for reference; this is not an actively maintained or currently validated software release.
+
 ## Hardware and software
 
 | Task | Hardware | Software |
@@ -38,6 +41,11 @@ Watch the full recordings on YouTube · [Mavic Mini](https://youtu.be/JP0161wj_B
 My work with the M300 RTK began during the internship. I adapted a [DJI Onboard SDK camera sample](03-M300-SSD/camera-stream-callback-sample.cpp) to process live frames from the drone’s first-person camera. The Jetson runs a [TensorFlow SSD MobileNet V3 detector](03-M300-SSD/) and saves annotated frames for inspection.
 
 I built on this camera integration in my NTU final-year project, deploying a YOLOv5s detector for cracks and corrosion.
+
+## Related project and attribution
+
+- [NTU final-year drone inspection project (2022–23)](https://github.com/zijian98/ntu-fyp-drone-inspection): the follow-on defect-detection work.
+- The [DJI Onboard SDK](https://github.com/dji-sdk/Onboard-SDK) camera sample retains its original copyright and license notice in the source. Third-party SDKs, model files and other assets remain subject to their respective terms. No repository-wide open-source license is declared.
 
 ---
 
